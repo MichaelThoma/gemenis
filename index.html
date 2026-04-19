@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mini Gemini Cyberpunk</title>
+
+<link rel="stylesheet" href="./style.css">
+
+<!-- Prism -->
+<link href="https://cdn.jsdelivr.net/npm/prismjs/themes/prism-tomorrow.css" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/prismjs/prism.js"></script>
+
+<!-- Marked -->
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+<!-- ApexCharts -->
+<script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+
+</head>
+
+<body>
+
+<header>
+  <h1>⚡ MINI GEMINI AI</h1>
+  <button id="voiceToggle">🔊</button>
+</header>
+
+<aside id="sidebar"></aside>
+
+<main id="chat"></main>
+
+<div class="input-zone">
+  <input type="file" id="fileInput" multiple>
+  <textarea id="prompt" placeholder="Escribe..."></textarea>
+  <button id="newChat">+</button>
+  <button id="send">Enviar</button>
+</div>
+
+<!-- MODAL PRO -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <h2>🔐 API Key Requerida</h2>
+    <input id="newKey" placeholder="Nueva API Key">
+    <button id="saveKey">Guardar</button>
+  </div>
+</div>
+
+<script type="module" src="./main.js"></script>
+
+</body>
+</html>

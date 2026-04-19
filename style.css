@@ -1,0 +1,73 @@
+body {
+  margin:0;
+  font-family: monospace;
+  background:#0a0a0a;
+  color:#fff;
+}
+
+h1 {
+  color:#fff380;
+}
+
+header {
+  display:flex;
+  justify-content:space-between;
+  padding:10px;
+  background:#111;
+}
+
+#chat {
+  height:70vh;
+  overflow:auto;
+  padding:10px;
+}
+
+.msg {
+  margin:10px;
+  padding:10px;
+  border-radius:10px;
+}
+
+.user {
+  background:#002b36;
+}
+
+.ai {
+  background:#001f1f;
+}
+
+.input-zone {
+  display:flex;
+  gap:5px;
+  padding:10px;
+}
+
+textarea {
+  flex:1;
+  background:#111;
+  color:#00ffcc;
+}
+
+button {
+  background:#00ffcc;
+  border:none;
+  padding:10px;
+  cursor:pointer;
+}
+
+.modal {
+  display:none;
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.8);
+}
+
+.modal-content {
+  background:#111;
+  padding:20px;
+  margin:10% auto;
+  width:300px;
+}
